@@ -1,0 +1,281 @@
+/* Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f9;
+  color: #1e293b;
+}
+
+/* Container */
+
+.container {
+  width: 90%;
+  max-width: 1300px;
+  margin: auto;
+  min-height: 80vh;
+  padding: 20px 0;
+}
+
+/* Navbar */
+
+.navbar {
+  background: #0f172a;
+  color: white;
+  padding: 18px 40px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar h2 {
+  font-size: 1.5rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+/* Hero */
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #64748b;
+}
+
+/* Countries Grid */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fill,
+    minmax(220px, 1fr)
+  );
+
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* Country Card */
+
+.card {
+  background: white;
+  border-radius: 15px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 8px 20px rgba(0,0,0,0.10);
+
+  transition: 0.3s;
+
+  max-width: 250px;
+
+  margin: auto;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* Flag */
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+/* Card Content */
+
+.card-content {
+  padding: 15px;
+}
+
+.card h3 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+  color: #475569;
+}
+
+/* Buttons */
+
+.btn {
+  display: block;
+
+  margin-top: 12px;
+
+  text-align: center;
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  background: #0d1830;
+
+  color: white;
+
+  text-decoration: none;
+
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #1a2952;
+}
+
+/* Search */
+
+input {
+  width: 100%;
+
+  max-width: 500px;
+
+  padding: 14px;
+
+  border: 1px solid #dbeafe;
+
+  border-radius: 10px;
+
+  font-size: 1rem;
+
+  margin: 20px 0;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* Search Cards */
+
+.search-card {
+  background: white;
+
+  border-radius: 15px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 8px 20px rgba(0,0,0,0.10);
+
+  padding: 15px;
+
+  transition: 0.3s;
+}
+
+.search-card:hover {
+  transform: translateY(-8px);
+}
+
+.search-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+
+  border-radius: 10px;
+}
+
+.search-card h3 {
+  margin-top: 12px;
+  margin-bottom: 10px;
+}
+
+.search-card p {
+  margin-bottom: 6px;
+  color: #475569;
+}
+
+/* Page Titles */
+
+h1 {
+  margin-bottom: 20px;
+}
+
+/* Footer */
+
+.footer {
+  background: #0f172a;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 25px;
+
+  margin-top: 50px;
+}
+
+/* Loading */
+
+.loading {
+  text-align: center;
+  padding: 60px;
+  font-size: 1.4rem;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    max-width: 100%;
+  }
+}
